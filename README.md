@@ -3,6 +3,8 @@
 분석 실무에서 가장 많이 쓰는 기기인 **HPLC**와 **GC**를 브라우저에서 단계별로 조작해 보며 배우는 학습용 시뮬레이터입니다.
 Agilent / Shimadzu 두 브랜드를 클릭으로 바꿔 볼 수 있고, 장비 그림의 번호 핫스팟을 눌러 조작합니다.
 
+**바로 체험하기: [https://jhkini.github.io/analysis-lab-sim/](https://jhkini.github.io/analysis-lab-sim/)**
+
 ## 화면 미리보기
 
 | HPLC · 시스템 적합성(SST) 통과 | 정량 · 검량선과 함량 판정 | HPLC · SST 불합격 |
