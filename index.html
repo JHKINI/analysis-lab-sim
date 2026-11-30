@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>분석기기 방탈출 시뮬레이터 · HPLC · GC</title>
+<meta name="description" content="HPLC와 GC 조작 순서와 시스템 적합성 판정을 단계별로 체험하는 학습용 시뮬레이터">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+  <header class="hero">
+    <h1>분석기기 방탈출 시뮬레이터</h1>
+    <p class="sub">방을 차례로 열어 시스템 적합성을 통과해 탈출하고, 검량선 작성과 시료 정량까지 이어가세요. 번호 버튼이나 그림 속 번호를 눌러 조작해요.</p>
+    <div class="badge-row"><span>🔓 잠금 해제</span><span>점수·등급</span><span>💡 힌트</span><span>🏅 업적</span></div>
+  </header>
+
+  <div class="picker">
+    <div class="picker-row">
+      <span class="lab">장비</span>
+      <div class="seg" role="group" aria-label="장비 선택">
+        <button type="button" data-instrument="hplc" aria-pressed="true">HPLC</button>
+        <button type="button" data-instrument="gc" aria-pressed="false">GC</button>
+      </div>
+      <span class="lab">브랜드</span>
+      <div class="seg" role="group" aria-label="브랜드 선택">
+        <button type="button" data-brand="agilent" aria-pressed="true">Agilent</button>
+        <button type="button" data-brand="shimadzu" aria-pressed="false">Shimadzu</button>
+      </div>
+    </div>
+  </div>
+
+  <details>
+    <summary>왜 HPLC·GC이고, 왜 이 두 브랜드인가요?</summary>
+    <p>제약 품질관리 현장에서 HPLC는 순도·함량·안정성 시험에, GC는 휘발성 성분과 잔류 용매 시험에 쓰여요. 채용 공고에서도 "기기 분석(HPLC, GC)" 경험을 우대하는 경우를 흔히 볼 수 있어요. 다만 UV-Vis, ICP-MS 등 다른 장비도 함께 쓰여요.</p>
+    <p>시장조사 보고서에서 HPLC는 Waters, Agilent, Shimadzu, Thermo Fisher가, GC는 Agilent, Thermo Fisher, Shimadzu가 주요 업체로 거론돼요. 두 시장 모두 상위권이고 HPLC와 GC를 둘 다 만드는 Agilent와 Shimadzu를 먼저 넣었어요. 한국 현장의 정확한 점유율 자료는 확인하지 못했어요. 다른 브랜드는 <code>js/data.js</code>에 항목을 추가하면 돼요.</p>
+  </details>
+
+  <div id="lab"></div>
+
+  <p class="note">학습용 시뮬레이터예요. 체류시간, 피크 폭, 압력 등은 원리를 보여 주기 위해 단순화한 모델로 계산하며 실제 장비의 값과 다를 수 있어요. 장비 그림은 특정 제품의 외관이 아니라 일반적인 구조도이고, 브랜드별 모델명과 소프트웨어 용어는 대표적인 예시예요. 판정 기준도 연습용이며, 실제 기준은 시험법과 약전을 따릅니다.</p>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
